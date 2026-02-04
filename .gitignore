@@ -1,0 +1,28 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+.env
+.env.*
+venv/
+venv*/
+env/
+ENV/
+
+# Django static/media
+staticfiles/
+media/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Por si venía dentro del paquete
+.git/
